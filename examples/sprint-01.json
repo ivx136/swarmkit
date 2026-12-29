@@ -1,0 +1,9 @@
+{
+  "name": "Local coding workflow demonstration",
+  "tasks": [
+    {"id":"architecture","role":"architect","dependsOn":[],"goal":"Inspect target project and propose a minimal, reviewable implementation plan. Do not modify files."},
+    {"id":"implementation","role":"backend","dependsOn":["architecture"],"goal":"Implement a small CLI improvement from the architecture report. Stay inside the target directory."},
+    {"id":"qa","role":"qa","dependsOn":["implementation"],"goal":"Inspect the diff and run authorized offline checks, listing exact commands and outcomes."},
+    {"id":"review","role":"reviewer","dependsOn":["qa"],"goal":"Review the actual changes, identify blockers and prepare a handoff for human/Codex review. Do not commit or push."}
+  ]
+}

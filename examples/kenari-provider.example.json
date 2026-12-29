@@ -1,0 +1,12 @@
+{
+  "providers": {
+    "kenari": {
+      "baseUrl": "https://kenari.id/v1",
+      "api": "openai-completions",
+      "apiKey": "$KENARI_API_KEY",
+      "models": [
+        {"id": "deepseek-v4-1-flash-1214"}
+      ]
+    }
+  }
+}

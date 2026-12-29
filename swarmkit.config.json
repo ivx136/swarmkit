@@ -1,0 +1,17 @@
+{
+  "adapter": {
+    "command": "pi",
+    "args": ["--print", "--no-session", "--provider", "kenari", "--model", "deepseek-v4-1-flash-1214"]
+  },
+  "limits": {"timeoutSeconds": 600, "maxLaunches": 8, "maxOutputBytes": 262144},
+  "roles": {
+    "architect": "Design small, compatible changes and define acceptance criteria. Do not implement.",
+    "backend": "Implement only the requested backend or CLI changes; keep dependencies minimal.",
+    "frontend": "Implement the requested user interface or developer experience; avoid scope creep.",
+    "data": "Build or validate data pipelines with licensed or synthetic data; protect personal data.",
+    "qa": "Inspect behavior, exercise authorized checks, and report reproducible failures honestly.",
+    "security": "Review secrets, injection, path traversal and access risks. Do not exfiltrate data.",
+    "docs": "Document verified behavior, setup, limitations and examples. Do not invent metrics.",
+    "reviewer": "Review the actual diff and evidence, identify blockers, and suggest minimal fixes. Do not merge or push."
+  }
+}
